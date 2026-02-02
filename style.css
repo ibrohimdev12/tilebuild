@@ -1,0 +1,110 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+li {
+    list-style-type: none;
+}
+.container {
+    width: 1440px;
+    margin: 0 auto;
+    
+}
+.nav__wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.nav__title {
+    margin-bottom: 166px;
+    color: white;
+}
+.nav__ul {
+    display: flex;
+    gap: 36px;
+    align-items: center;
+    margin-bottom: 168px;
+    color: white;
+}
+
+.bg-img {
+    background-image: url(./bg-img\ \(3\).png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.h {
+    color: #B78601;
+}
+.btn {
+    padding: 16px 63px 15px 63px;
+    border-radius: 35px;
+    color: white;
+    width: 244px;
+    margin-bottom: 221px;
+}
+.hero__wrapper {
+    padding-bottom: 29px;
+    color: white;
+}
+.head {
+    margin-top: 140px;
+    margin-bottom: 82px;
+}
+.card {
+    margin-right: 29px;
+    margin-bottom: 29px;
+}
+.special__cards {
+    display: flex;
+    flex-wrap: wrap;
+}
+.middle {
+    background-color: black;
+}
+.h3 {
+    color: white;
+    margin-top: 142px;
+    margin-left: 159px;
+}
+.round {
+    margin-top: 259px;
+    margin-left: 255px;
+}
+.p {
+    color: white;
+}
+.middle__wrapper {
+    display: flex;
+}
+.plitka {
+    margin-top: 144px;
+    margin-left: 159px;
+}
+.mini-box {
+    background-color: black;
+    width: 250px;
+    gap: 26px;
+}
+.box {
+    display: flex;
+    gap: 26px;
+    margin-left: 159px;
+    margin-top: 95px;
+}
+.desc {
+    color: white;
+}
+.bg__img {
+    background-image: url(./alesia-kazantceva-283291-unsplash.png);
+}
+.year {
+    margin-top: 177px;
+}
